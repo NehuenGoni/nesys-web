@@ -1,0 +1,107 @@
+{
+  "_pendientes": [
+    "historia: borrador mínimo, falta /docs/historia",
+    "trickapp: titular y detalle son SUPUESTO, confirmar features y precio",
+    "casos: 'la administre sola' es SUPUESTO",
+    "contacto: sin promesa de plazo hasta confirmar"
+  ],
+  "meta": {
+    "title": "Nesys — Software que sostiene",
+    "description": "Un estudio de software ágil, con estándares de empresa grande. Creadores de TrickApp y desarrollo a medida: ecommerce, sitios y plataformas.",
+    "ogAlt": "Nesys — Software que sostiene"
+  },
+  "nav": {
+    "label": "Principal",
+    "home": "Nesys, inicio",
+    "trickapp": "TrickApp",
+    "casos": "Desarrollo a medida",
+    "historia": "Historia",
+    "contacto": "Contacto",
+    "menuAbrir": "Abrir menú",
+    "menuCerrar": "Cerrar menú",
+    "skip": "Saltar al contenido",
+    "tema": "Cambiar tema claro u oscuro"
+  },
+  "hero": {
+    "etiqueta": "Estudio de software",
+    "titulo": "Software que sostiene.",
+    "bajada": "Un estudio de software ágil, con estándares de empresa grande. Hacemos TrickApp y desarrollamos a medida lo que tu negocio necesita para funcionar.",
+    "ctaPrimario": "Hablemos",
+    "ctaSecundario": "Conocé TrickApp",
+    "pruebasLabel": "En producción",
+    "pruebas": [
+      "3 ecommerce en producción",
+      "TrickApp en uso por una liga nacional",
+      "Sitios para una agencia de EE. UU."
+    ]
+  },
+  "trickapp": {
+    "etiqueta": "Producto",
+    "titulo": "Torneos de truco sin planillas.",
+    "texto": "TrickApp es la plataforma para organizar torneos de truco: inscripciones, cruces, resultados y tablas en un solo lugar. Hoy la usa una liga nacional.",
+    "paraQuienTitulo": "Para quién",
+    "paraQuien": "Para ligas, clubes y organizadores de torneos. Se paga con una suscripción mensual.",
+    "cta": "Conocé TrickApp",
+    "logoAlt": "TrickApp"
+  },
+  "casos": {
+    "etiqueta": "Desarrollo a medida",
+    "titulo": "Cuando lo que necesitás no existe armado, lo construimos.",
+    "texto": "Hablás con quien escribe el código, y las decisiones se toman en el día.",
+    "items": [
+      {
+        "titulo": "Tres ecommerce para comercios locales",
+        "texto": "Mercado Pago y MiCorreo integrados, con stock compartido entre canales de venta.",
+        "tags": ["Mercado Pago", "MiCorreo", "Stock compartido"]
+      },
+      {
+        "titulo": "Sitios web para una agencia de marketing de EE. UU.",
+        "texto": "Sitios pensados para que la agencia los administre sola.",
+        "tags": ["Sitios web", "Inglés"]
+      }
+    ]
+  },
+  "historia": {
+    "etiqueta": "Historia",
+    "titulo": "Quiénes somos",
+    "parrafos": [
+      "Nesys es la empresa de software de Nehuen Goñi. Somos un equipo chico, y está bien así: hablás directo con quien hace el trabajo.",
+      "Empezamos resolviendo problemas concretos: tres ecommerce y sitios para una agencia de EE. UU. De ahí salió TrickApp.",
+      "El nombre y el símbolo dicen lo mismo que la firma. Una “n” hecha de dos pilares y una viga: software que sostiene."
+    ]
+  },
+  "contacto": {
+    "etiqueta": "Contacto",
+    "titulo": "Contanos qué necesitás.",
+    "texto": "Escribinos y te respondemos por mail.",
+    "nombre": "Nombre",
+    "email": "Email",
+    "mensaje": "Mensaje",
+    "enviar": "Enviar mensaje",
+    "enviando": "Enviando…",
+    "ok": "Listo, recibimos tu mensaje.",
+    "error": "No pudimos enviarlo. Escribinos a",
+    "privacidadPre": "Usamos tus datos solo para responderte.",
+    "privacidadLink": "Política de privacidad",
+    "errores": {
+      "nombre": "Ingresá tu nombre.",
+      "email": "Ingresá un email válido.",
+      "mensaje": "Escribí un mensaje de al menos 10 caracteres."
+    }
+  },
+  "footer": {
+    "email": "Email",
+    "navegacion": "Secciones",
+    "privacidad": "Privacidad",
+    "derechos": "Nesys. Todos los derechos reservados."
+  },
+  "privacidad": {
+    "titulo": "Política de privacidad",
+    "volver": "Volver al inicio",
+    "parrafos": [
+      "Cuando usás el formulario de contacto, recibimos tu nombre, tu email y tu mensaje.",
+      "Los usamos solo para responderte. No los vendemos ni los compartimos con terceros, salvo el servicio que envía el mail (Resend).",
+      "Si querés que borremos tus datos, escribinos a hola@nesys.com.ar."
+    ]
+  }
+}

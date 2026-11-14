@@ -1,0 +1,98 @@
+@import "tailwindcss";
+@import "../styles/tokens.css";
+
+/* Fuentes: next/font expone --font-plex-*; los tokens las usan vía --font-sans/--font-mono. */
+:root {
+  --font-sans: var(--font-plex-sans), system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-mono: var(--font-plex-mono), ui-monospace, "SFMono-Regular", Menlo, monospace;
+  --header-h: 72px;
+}
+
+/* Solo la paleta del brandbook: nada de colores por defecto de Tailwind. */
+@theme inline {
+  --color-*: initial;
+  --color-violeta-noche: var(--violeta-noche);
+  --color-cian: var(--cian);
+  --color-cian-claro: var(--cian-claro);
+  --color-fondo: var(--fondo);
+  --color-superficie: var(--superficie);
+  --color-hielo: var(--hielo);
+  --color-tinta: var(--tinta);
+  --color-texto-secundario: var(--texto-secundario);
+  --color-acero: var(--acero);
+  --color-linea: var(--linea);
+  --color-sobre-marca: var(--sobre-marca);
+  --color-foco: var(--foco);
+  --color-exito: var(--exito);
+  --color-alerta: var(--alerta);
+  --color-error: var(--error);
+  --color-transparent: transparent;
+  --color-current: currentColor;
+
+  --font-sans: var(--font-sans);
+  --font-mono: var(--font-mono);
+
+  --radius-sm: var(--radius-sm);
+  --radius-lg: var(--radius-lg);
+  --radius-pill: var(--radius-pill);
+
+  --shadow-flotante: var(--shadow-flotante);
+}
+
+html {
+  scroll-padding-top: var(--header-h);
+  -webkit-text-size-adjust: 100%;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
+body {
+  background: var(--fondo);
+  color: var(--tinta);
+  font-family: var(--font-sans);
+  font-size: 18px;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+
+:focus-visible {
+  outline: 2px solid var(--foco);
+  outline-offset: 2px;
+}
+
+::selection {
+  background: var(--cian-claro);
+  color: #1e1538;
+}
+
+/* Escala responsive: en mobile los títulos bajan; desktop respeta el brandbook. */
+.text-display {
+  font-size: clamp(2.5rem, 1.6rem + 3.6vw, 4.5rem);
+}
+.text-h1 {
+  font-size: clamp(2rem, 1.4rem + 2.4vw, 3rem);
+}
+.text-h2 {
+  font-size: clamp(1.625rem, 1.3rem + 1.4vw, 2rem);
+}
+
+/* Entrada sutil de secciones (solo opacidad y 8 px de desplazamiento). */
+@media (prefers-reduced-motion: no-preference) {
+  @keyframes entrar {
+    from {
+      opacity: 0;
+      transform: translateY(8px);
+    }
+    to {
+      opacity: 1;
+      transform: none;
+    }
+  }
+  .entrar {
+    animation: entrar 0.5s ease-out both;
+  }
+}
