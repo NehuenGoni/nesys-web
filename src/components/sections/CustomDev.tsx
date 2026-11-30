@@ -1,12 +1,10 @@
 import { Card, Chip } from "@/components/ui/Card";
 import { Section } from "@/components/ui/Section";
-import { SectionLabel } from "@/components/ui/SectionLabel";
 import type { Dictionary } from "@/lib/i18n";
 
 export function CustomDev({ t }: { t: Dictionary["casos"] }) {
   return (
     <Section id="casos" labelledBy="casos-titulo" tone="superficie">
-      <SectionLabel>{t.etiqueta}</SectionLabel>
       <h2 id="casos-titulo" className="text-h1 max-w-[24ch] text-tinta">
         {t.titulo}
       </h2>

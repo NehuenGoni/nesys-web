@@ -1,6 +1,5 @@
 import Link from "next/link";
 import { Section } from "@/components/ui/Section";
-import { SectionLabel } from "@/components/ui/SectionLabel";
 import type { Dictionary } from "@/lib/i18n";
 import { site } from "@/lib/site";
 import { ContactForm } from "./ContactForm";
@@ -10,7 +9,6 @@ export function Contact({ t }: { t: Dictionary["contacto"] }) {
     <Section id="contacto" labelledBy="contacto-titulo">
       <div className="grid gap-8 lg:grid-cols-[1fr_1.2fr] lg:gap-12">
         <div>
-          <SectionLabel>{t.etiqueta}</SectionLabel>
           <h2 id="contacto-titulo" className="text-h1 text-tinta">
             {t.titulo}
           </h2>

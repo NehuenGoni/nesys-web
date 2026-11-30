@@ -6,9 +6,9 @@
     "contacto: sin promesa de plazo hasta confirmar"
   ],
   "meta": {
-    "title": "Nesys — Software que sostiene",
+    "title": "Nesys | Software que sostiene",
     "description": "Un estudio de software ágil, con estándares de empresa grande. Creadores de TrickApp y desarrollo a medida: ecommerce, sitios y plataformas.",
-    "ogAlt": "Nesys — Software que sostiene"
+    "ogAlt": "Nesys | Software que sostiene"
   },
   "nav": {
     "label": "Principal",
@@ -45,7 +45,6 @@
     "logoAlt": "TrickApp"
   },
   "casos": {
-    "etiqueta": "Desarrollo a medida",
     "titulo": "Cuando lo que necesitás no existe armado, lo construimos.",
     "texto": "Hablás con quien escribe el código, y las decisiones se toman en el día.",
     "items": [
@@ -62,7 +61,6 @@
     ]
   },
   "historia": {
-    "etiqueta": "Historia",
     "titulo": "Quiénes somos",
     "parrafos": [
       "Nesys es la empresa de software de Nehuen Goñi. Somos un equipo chico, y está bien así: hablás directo con quien hace el trabajo.",
@@ -71,7 +69,6 @@
     ]
   },
   "contacto": {
-    "etiqueta": "Contacto",
     "titulo": "Contanos qué necesitás.",
     "texto": "Escribinos y te respondemos por mail.",
     "nombre": "Nombre",

@@ -6,7 +6,7 @@ import { getDictionary } from "@/lib/i18n";
 export async function generateMetadata({ params }: PageProps<"/[lang]/privacidad">): Promise<Metadata> {
   const { lang } = await params;
   const t = await getDictionary(lang);
-  return { title: `${t.privacidad.titulo} — Nesys`, alternates: { canonical: "/privacidad" } };
+  return { title: `${t.privacidad.titulo} | Nesys`, alternates: { canonical: "/privacidad" } };
 }
 
 export default async function Privacidad({ params }: PageProps<"/[lang]/privacidad">) {
