@@ -38,12 +38,25 @@ Cuadrado de 64 × 64 unidades, esquinas rectas (`radius-0`).
 
 En el logo horizontal, el símbolo mide lo mismo que la altura de la “n” de “nesys” más un 10 %, y la separación entre los dos es igual a 0,3 veces el lado del símbolo.
 
+### Logo horizontal con símbolo grande
+
+Variante para el menú y el pie de la web, donde el logo va chico y el símbolo tiene que leerse.
+
+- **Lado del símbolo**: el del logo horizontal más el descendente de la “y” (≈ 1,34 veces). Es la distancia entre el borde superior del símbolo normal y el pie de la “y”.
+- **Apoyo**: la base del cuadrado va sobre la línea de base de la “n”, igual que en el logo horizontal. El cuadrado crece hacia arriba, nunca hacia abajo.
+- **Nombre**: mismo tamaño y misma separación que en el logo horizontal (0,3 veces el lado del símbolo *normal*).
+- **Área de seguridad y mínimo**: los del logo horizontal, medidos sobre el nombre.
+- Fuera de la web (firma de mail, documentos, tarjeta) se usa el logo horizontal.
+
+En el código es `<Logo symbol="grande" />` (`src/components/brand/Logo.tsx`).
+
 ### Versiones de color
 
 | Fondo | Símbolo | Nombre |
 | --- | --- | --- |
 | `fondo`, `superficie`, `hielo` | cuadrado `violeta-noche`, n `sobre-marca` | `tinta` |
 | `violeta-noche` | cuadrado `sobre-marca`, n `violeta-noche` | `sobre-marca` |
+| `fondo` del tema oscuro (#120D22) | cuadrado `tinta`, n `fondo` | `tinta` |
 | `cian` (solo íconos) | cuadrado `cian`, n `sobre-marca` | — |
 | Fotos o colores de otra marca (ej. verde de TrickApp) | cuadrado blanco, n en el color del fondo | blanco |
 
@@ -120,7 +133,7 @@ TrickApp es la marca cálida (verde paño, rojo, dorado); Nesys es la marca sobr
 ## Aplicaciones
 
 - **Tarjeta personal** (85 × 55 mm): frente `violeta-noche` con el logo horizontal en blanco centrado; dorso `fondo` con nombre (`h3`), cargo (`acero`) y mail y web en `code`.
-- **Web** (nesys.com.ar): menú blanco con el logo horizontal y borde inferior `linea`; portada en `superficie` con `display` + `body-lg` + botón principal “Conocé TrickApp” y secundario “Ver casos”.
+- **Web** (nesys.com.ar): menú blanco con el logo horizontal con símbolo grande y borde inferior `linea`; portada en `superficie` con `display` + `body-lg` + botón principal “Conocé TrickApp” y secundario “Ver casos”.
 - **Avatar de redes** (LinkedIn, Instagram, GitHub): el símbolo `violeta` a sangre.
 - **Favicon**: el símbolo `violeta`, sin margen.
 - **Firma de mail**: logo horizontal a 120 px de ancho, nombre, cargo y un link a nesys.com.ar. Sin frases motivacionales.

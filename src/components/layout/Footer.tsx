@@ -22,14 +22,16 @@ export function Footer({ t, nav, lang }: { t: Dictionary["footer"]; nav: Diction
     <footer className="border-t border-linea bg-fondo py-12">
       <Container className="flex flex-col gap-12 md:flex-row md:justify-between">
         <div className="flex flex-col gap-3">
-          <Logo width={120} title="Nesys" />
-          <p className="text-label mt-3 text-acero">{t.email}</p>
-          <a href={`mailto:${site.email}`} className="text-code text-cian underline underline-offset-4">
-            {site.email}
-          </a>
+          <Logo width={120} symbol="grande" title="Nesys" />
+          <p className="text-code mt-3 text-texto-secundario">
+            {t.email}:{" "}
+            <a href={`mailto:${site.email}`} className="text-cian underline underline-offset-4">
+              {site.email}
+            </a>
+          </p>
         </div>
         <nav aria-label={t.navegacion}>
-          <ul className="flex flex-col gap-3">
+          <ul className="flex flex-wrap gap-x-8 gap-y-3">
             {links.map((l) => (
               <li key={l.href}>
                 <a href={l.href} className="text-body-sm text-texto-secundario hover:text-tinta">

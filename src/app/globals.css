@@ -6,6 +6,22 @@
   --font-sans: var(--font-plex-sans), system-ui, -apple-system, "Segoe UI", sans-serif;
   --font-mono: var(--font-plex-mono), ui-monospace, "SFMono-Regular", Menlo, monospace;
   --header-h: 72px;
+  /* Símbolo del logo (versión para fondo claro del brandbook). */
+  --logo-cuadrado: var(--violeta-noche);
+  --logo-n: var(--sobre-marca);
+}
+
+/* Tema oscuro: el fondo es violeta casi negro, así que va la versión invertida del brandbook
+   (cuadrado claro, n del color del fondo). Mismo tono que el nombre para que lean como una pieza. */
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --logo-cuadrado: var(--tinta);
+    --logo-n: var(--fondo);
+  }
+}
+:root[data-theme="dark"] {
+  --logo-cuadrado: var(--tinta);
+  --logo-n: var(--fondo);
 }
 
 /* Solo la paleta del brandbook: nada de colores por defecto de Tailwind. */

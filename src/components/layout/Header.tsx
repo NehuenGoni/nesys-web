@@ -18,7 +18,7 @@ export function Header({ t, lang }: { t: Dictionary["nav"]; lang: Locale }) {
     <header className="sticky top-0 z-40 border-b border-linea bg-fondo">
       <Container className="flex h-[var(--header-h)] items-center justify-between">
         <Link href={home} aria-label={t.home} className="rounded-sm">
-          <Logo width={120} title="Nesys" />
+          <Logo width={120} symbol="grande" title="Nesys" />
         </Link>
         <div className="flex items-center gap-2">
           <nav aria-label={t.label} className="hidden md:block">
