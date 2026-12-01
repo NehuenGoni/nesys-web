@@ -1,6 +1,6 @@
 import { Logo } from "@/components/brand/Logo";
 import { Container } from "@/components/ui/Container";
-import type { Dictionary } from "@/lib/i18n";
+import { localePath, type Dictionary, type Locale } from "@/lib/i18n";
 import { site } from "@/lib/site";
 
 // El año se calcula una vez y se cachea: new Date() suelto rompe el prerender (cacheComponents).
@@ -9,13 +9,14 @@ async function Year() {
   return new Date().getFullYear();
 }
 
-export function Footer({ t, nav }: { t: Dictionary["footer"]; nav: Dictionary["nav"] }) {
+export function Footer({ t, nav, lang }: { t: Dictionary["footer"]; nav: Dictionary["nav"]; lang: Locale }) {
+  const home = localePath(lang);
   const links = [
-    { href: "/#trickapp", label: nav.trickapp },
-    { href: "/#casos", label: nav.casos },
-    { href: "/#historia", label: nav.historia },
-    { href: "/#contacto", label: nav.contacto },
-    { href: "/privacidad", label: t.privacidad },
+    { href: `${home}#trickapp`, label: nav.trickapp },
+    { href: `${home}#casos`, label: nav.casos },
+    { href: `${home}#historia`, label: nav.historia },
+    { href: `${home}#contacto`, label: nav.contacto },
+    { href: localePath(lang, "privacidad"), label: t.privacidad },
   ];
   return (
     <footer className="border-t border-linea bg-fondo py-12">

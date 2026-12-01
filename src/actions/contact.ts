@@ -2,6 +2,7 @@
 
 import { Resend } from "resend";
 import { looksLikeBot, oneLine } from "@/lib/antispam";
+import { hasLocale } from "@/lib/i18n-routing";
 import { contactSchema, type ContactField, type ContactState } from "@/lib/contact-schema";
 
 export async function sendContact(_prev: ContactState, formData: FormData): Promise<ContactState> {
@@ -30,13 +31,15 @@ export async function sendContact(_prev: ContactState, formData: FormData): Prom
   }
 
   const { name, email, message } = parsed.data;
+  const lang = String(formData.get("lang") ?? "");
+  const idioma = hasLocale(lang) ? lang : "es";
   try {
     const { error } = await new Resend(apiKey).emails.send({
       from,
       to,
       replyTo: email,
       subject: `Contacto web: ${oneLine(name)}`.slice(0, 150),
-      text: `Nombre: ${oneLine(name)}\nEmail: ${email}\n\n${message}`,
+      text: `Nombre: ${oneLine(name)}\nEmail: ${email}\nIdioma: ${idioma}\n\n${message}`,
     });
     if (error) {
       console.error("[contact] Resend:", error.message);

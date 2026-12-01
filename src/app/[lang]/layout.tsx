@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { IBM_Plex_Mono, IBM_Plex_Sans } from "next/font/google";
 import { Footer } from "@/components/layout/Footer";
 import { Header } from "@/components/layout/Header";
-import { getDictionary, locales } from "@/lib/i18n";
+import { alternates, getDictionary, hasLocale, localePath, locales, ogLocales } from "@/lib/i18n";
 import { site } from "@/lib/site";
 import "../globals.css";
 
@@ -26,26 +26,30 @@ export function generateStaticParams() {
 export async function generateMetadata({ params }: LayoutProps<"/[lang]">): Promise<Metadata> {
   const { lang } = await params;
   const t = await getDictionary(lang);
+  if (!hasLocale(lang)) return {};
+  const home = localePath(lang);
+  // Imagen para redes: /og-image (español) o /en/og-image; el proxy mapea /og-image → /es/og-image.
+  const ogImage = home === "/" ? "/og-image" : `${home}/og-image`;
   return {
     metadataBase: new URL(site.url),
     title: t.meta.title,
     description: t.meta.description,
-    alternates: { canonical: "/" },
+    alternates: alternates(lang),
     openGraph: {
       type: "website",
       siteName: site.name,
       title: t.meta.title,
       description: t.meta.description,
-      locale: "es_AR",
-      url: "/",
-      // URL canónica (sin /es): el proxy redirige /es/* → /*.
-      images: [{ url: "/opengraph-image", width: 1200, height: 630, alt: t.meta.ogAlt }],
+      locale: ogLocales[lang],
+      alternateLocale: locales.filter((l) => l !== lang).map((l) => ogLocales[l]),
+      url: home,
+      images: [{ url: ogImage, width: 1200, height: 630, alt: t.meta.ogAlt }],
     },
     twitter: {
       card: "summary_large_image",
       title: t.meta.title,
       description: t.meta.description,
-      images: ["/opengraph-image"],
+      images: [ogImage],
     },
   };
 }
@@ -56,6 +60,7 @@ const themeScript = `try{var t=localStorage.getItem("theme");if(t!=="light"&&t!=
 export default async function RootLayout({ children, params }: LayoutProps<"/[lang]">) {
   const { lang } = await params;
   const t = await getDictionary(lang);
+  if (!hasLocale(lang)) return null;
   return (
     <html lang={lang} className={`${plexSans.variable} ${plexMono.variable}`} suppressHydrationWarning>
       <head>
@@ -68,11 +73,11 @@ export default async function RootLayout({ children, params }: LayoutProps<"/[la
         >
           {t.nav.skip}
         </a>
-        <Header t={t.nav} />
+        <Header t={t.nav} lang={lang} />
         <main id="contenido" className="flex-1">
           {children}
         </main>
-        <Footer t={t.footer} nav={t.nav} />
+        <Footer t={t.footer} nav={t.nav} lang={lang} />
       </body>
     </html>
   );

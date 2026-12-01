@@ -4,14 +4,14 @@ import { useActionState, useEffect, useRef } from "react";
 import { sendContact } from "@/actions/contact";
 import { Button } from "@/components/ui/Button";
 import type { ContactField, ContactState } from "@/lib/contact-schema";
-import type { Dictionary } from "@/lib/i18n";
+import type { Dictionary, Locale } from "@/lib/i18n";
 
 const initial: ContactState = { status: "idle" };
 
 const inputClass =
   "w-full rounded-sm border border-linea bg-fondo px-4 py-3 text-body text-tinta placeholder:text-acero aria-[invalid=true]:border-error";
 
-export function ContactForm({ t, email }: { t: Dictionary["contacto"]; email: string }) {
+export function ContactForm({ t, email, lang }: { t: Dictionary["contacto"]; email: string; lang: Locale }) {
   const [state, action, pending] = useActionState(sendContact, initial);
   const renderedAt = useRef<HTMLInputElement>(null);
   const formRef = useRef<HTMLFormElement>(null);
@@ -64,6 +64,7 @@ export function ContactForm({ t, email }: { t: Dictionary["contacto"]; email: st
         <input id="website" name="website" type="text" tabIndex={-1} autoComplete="off" />
       </div>
       <input ref={renderedAt} type="hidden" name="renderedAt" defaultValue="" />
+      <input type="hidden" name="lang" value={lang} />
 
       <div className="flex flex-col gap-4 sm:flex-row sm:items-center">
         <Button type="submit" disabled={pending} className="sm:self-start">

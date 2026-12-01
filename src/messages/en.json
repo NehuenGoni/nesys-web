@@ -1,0 +1,97 @@
+{
+  "meta": {
+    "title": "Nesys | Software built to hold",
+    "description": "A nimble software studio with big-company standards. Makers of TrickApp, plus custom development: ecommerce, websites and platforms.",
+    "ogAlt": "Nesys | Software built to hold"
+  },
+  "nav": {
+    "label": "Main",
+    "home": "Nesys, home",
+    "trickapp": "TrickApp",
+    "casos": "Custom development",
+    "historia": "About",
+    "contacto": "Contact",
+    "menuAbrir": "Open menu",
+    "menuCerrar": "Close menu",
+    "skip": "Skip to content",
+    "tema": "Toggle light or dark theme"
+  },
+  "hero": {
+    "etiqueta": "Software studio",
+    "titulo": "Software built to hold.",
+    "bajada": "A nimble software studio with big-company standards. We make TrickApp, and we build the custom software your business needs to run.",
+    "ctaPrimario": "Let's talk",
+    "ctaSecundario": "Meet TrickApp",
+    "pruebasLabel": "In production",
+    "pruebas": [
+      "3 ecommerce stores in production",
+      "Websites for a US agency"
+    ]
+  },
+  "trickapp": {
+    "etiqueta": "Product",
+    "titulo": "Truco tournaments, no spreadsheets.",
+    "texto": "TrickApp is the platform for running truco tournaments: sign-ups, matchups, results and standings, all in one place.",
+    "paraQuienTitulo": "Who it's for",
+    "paraQuien": "Leagues, clubs and tournament organizers. Billed as a monthly subscription.",
+    "cta": "Meet TrickApp",
+    "logoAlt": "TrickApp"
+  },
+  "casos": {
+    "titulo": "When what you need doesn't exist off the shelf, we build it.",
+    "texto": "You talk to the person writing the code, and decisions get made the same day.",
+    "items": [
+      {
+        "titulo": "Three ecommerce stores for local retailers",
+        "texto": "Mercado Pago and MiCorreo built in, with inventory shared across sales channels.",
+        "tags": ["Mercado Pago", "MiCorreo", "Shared inventory"]
+      },
+      {
+        "titulo": "Websites for a US marketing agency",
+        "texto": "Websites with SEO, on-time delivery and ongoing support.",
+        "tags": ["SEO", "Ongoing support", "English"]
+      }
+    ]
+  },
+  "historia": {
+    "titulo": "About us",
+    "parrafos": [
+      "Nesys is Nehuen Goñi's software company. We're a small team, and that's on purpose: you talk directly to the person doing the work.",
+      "TrickApp came first, built to run truco tournaments. Then came three ecommerce stores and websites for a US agency, and with them, Nesys.",
+      "The name and the symbol say the same thing as the tagline. An “n” made of two pillars and a beam: software built to hold."
+    ]
+  },
+  "contacto": {
+    "titulo": "Tell us what you need.",
+    "texto": "Write to us and we'll reply by email within one business day.",
+    "nombre": "Name",
+    "email": "Email",
+    "mensaje": "Message",
+    "enviar": "Send message",
+    "enviando": "Sending…",
+    "ok": "Done, we got your message.",
+    "error": "We couldn't send it. Email us at",
+    "privacidadPre": "We only use your details to reply to you.",
+    "privacidadLink": "Privacy policy",
+    "errores": {
+      "nombre": "Enter your name.",
+      "email": "Enter a valid email.",
+      "mensaje": "Write a message of at least 10 characters."
+    }
+  },
+  "footer": {
+    "email": "Email",
+    "navegacion": "Sections",
+    "privacidad": "Privacy",
+    "derechos": "Nesys. All rights reserved."
+  },
+  "privacidad": {
+    "titulo": "Privacy policy",
+    "volver": "Back to home",
+    "parrafos": [
+      "When you use the contact form, we receive your name, your email and your message.",
+      "We only use them to reply to you. We don't sell or share them with third parties, except the service that sends the email (Resend).",
+      "If you want us to delete your data, email us at hola@nesys.com.ar."
+    ]
+  }
+}

@@ -1,21 +1,23 @@
 import Link from "next/link";
 import { Logo } from "@/components/brand/Logo";
 import { Container } from "@/components/ui/Container";
-import type { Dictionary } from "@/lib/i18n";
+import { localePath, type Dictionary, type Locale } from "@/lib/i18n";
+import { LocaleSwitcher } from "./LocaleSwitcher";
 import { MobileMenu } from "./MobileMenu";
 import { ThemeToggle } from "./ThemeToggle";
 
-export function Header({ t }: { t: Dictionary["nav"] }) {
+export function Header({ t, lang }: { t: Dictionary["nav"]; lang: Locale }) {
+  const home = localePath(lang);
   const links = [
-    { href: "#trickapp", label: t.trickapp },
-    { href: "#casos", label: t.casos },
-    { href: "#historia", label: t.historia },
-    { href: "#contacto", label: t.contacto },
+    { href: `${home}#trickapp`, label: t.trickapp },
+    { href: `${home}#casos`, label: t.casos },
+    { href: `${home}#historia`, label: t.historia },
+    { href: `${home}#contacto`, label: t.contacto },
   ];
   return (
     <header className="sticky top-0 z-40 border-b border-linea bg-fondo">
       <Container className="flex h-[var(--header-h)] items-center justify-between">
-        <Link href="/" aria-label={t.home} className="rounded-sm">
+        <Link href={home} aria-label={t.home} className="rounded-sm">
           <Logo width={120} title="Nesys" />
         </Link>
         <div className="flex items-center gap-2">
@@ -30,6 +32,7 @@ export function Header({ t }: { t: Dictionary["nav"] }) {
               ))}
             </ul>
           </nav>
+          <LocaleSwitcher lang={lang} />
           <ThemeToggle label={t.tema} />
           <MobileMenu links={links} openLabel={t.menuAbrir} closeLabel={t.menuCerrar} />
         </div>

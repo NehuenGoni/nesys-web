@@ -1,19 +1,21 @@
 import { readFile } from "node:fs/promises";
 import path from "node:path";
 import { ImageResponse } from "next/og";
-import { getDictionary } from "@/lib/i18n";
+import { getDictionary, hasLocale } from "@/lib/i18n";
 import { site } from "@/lib/site";
 
-export const size = { width: 1200, height: 630 };
-export const contentType = "image/png";
+// Imagen para redes (1200×630). Route handler y no opengraph-image.tsx: así la URL la fija
+// la metadata (/og-image, /en/og-image) y no queda el /es/… interno que genera Next.
+const size = { width: 1200, height: 630 };
 
 // Colores del brandbook (tema claro): violeta-noche, sobre-marca, cian-claro.
 const VIOLETA = "#1E1538";
 const BLANCO = "#FFFFFF";
 const CIAN_CLARO = "#5CC8D7";
 
-export default async function Image({ params }: { params: Promise<{ lang: string }> }) {
-  const { lang } = await params;
+export async function GET(_req: Request, ctx: RouteContext<"/[lang]/og-image">) {
+  const { lang } = await ctx.params;
+  if (!hasLocale(lang)) return new Response("Not found", { status: 404 });
   const t = await getDictionary(lang);
   const dir = path.join(process.cwd(), "public", "fonts");
   const [sans, mono] = await Promise.all([

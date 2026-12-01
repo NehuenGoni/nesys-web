@@ -1,10 +1,4 @@
 {
-  "_pendientes": [
-    "historia: borrador mínimo, falta /docs/historia",
-    "trickapp: titular y detalle son SUPUESTO, confirmar features y precio",
-    "casos: 'la administre sola' es SUPUESTO",
-    "contacto: sin promesa de plazo hasta confirmar"
-  ],
   "meta": {
     "title": "Nesys | Software que sostiene",
     "description": "Un estudio de software ágil, con estándares de empresa grande. Creadores de TrickApp y desarrollo a medida: ecommerce, sitios y plataformas.",
@@ -31,14 +25,13 @@
     "pruebasLabel": "En producción",
     "pruebas": [
       "3 ecommerce en producción",
-      "TrickApp en uso por una liga nacional",
       "Sitios para una agencia de EE. UU."
     ]
   },
   "trickapp": {
     "etiqueta": "Producto",
     "titulo": "Torneos de truco sin planillas.",
-    "texto": "TrickApp es la plataforma para organizar torneos de truco: inscripciones, cruces, resultados y tablas en un solo lugar. Hoy la usa una liga nacional.",
+    "texto": "TrickApp es la plataforma para organizar torneos de truco: inscripciones, cruces, resultados y tablas en un solo lugar.",
     "paraQuienTitulo": "Para quién",
     "paraQuien": "Para ligas, clubes y organizadores de torneos. Se paga con una suscripción mensual.",
     "cta": "Conocé TrickApp",
@@ -55,8 +48,8 @@
       },
       {
         "titulo": "Sitios web para una agencia de marketing de EE. UU.",
-        "texto": "Sitios pensados para que la agencia los administre sola.",
-        "tags": ["Sitios web", "Inglés"]
+        "texto": "Sitios con SEO, entregas en tiempo y soporte continuo.",
+        "tags": ["SEO", "Soporte continuo", "Inglés"]
       }
     ]
   },
@@ -64,13 +57,13 @@
     "titulo": "Quiénes somos",
     "parrafos": [
       "Nesys es la empresa de software de Nehuen Goñi. Somos un equipo chico, y está bien así: hablás directo con quien hace el trabajo.",
-      "Empezamos resolviendo problemas concretos: tres ecommerce y sitios para una agencia de EE. UU. De ahí salió TrickApp.",
+      "Primero fue TrickApp, para resolver los torneos de truco. Después vinieron tres ecommerce y sitios para una agencia de EE. UU., y con ellos, Nesys.",
       "El nombre y el símbolo dicen lo mismo que la firma. Una “n” hecha de dos pilares y una viga: software que sostiene."
     ]
   },
   "contacto": {
     "titulo": "Contanos qué necesitás.",
-    "texto": "Escribinos y te respondemos por mail.",
+    "texto": "Escribinos y te respondemos por mail en menos de 24 h hábiles.",
     "nombre": "Nombre",
     "email": "Email",
     "mensaje": "Mensaje",
